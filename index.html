@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VASTRA — Handloom & Heritage Sarees</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    <span>Complimentary Pan-India Shipping on orders above ₹4,999</span>
+    <span class="dot">·</span>
+    <span>Use code <strong>HERITAGE10</strong> for 10% off your first drape</span>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" aria-label="Open menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+      </button>
+
+      <a href="#" class="brand-logo" aria-label="Vastra Home">
+        <span class="brand-name">VASTRA</span>
+        <span class="brand-sub">HANDLOOM ATELIER</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Primary">
+        <a href="#collection" data-filter-link="All">Shop All</a>
+        <a href="#collection" data-filter-link="Banarasi">Banarasi</a>
+        <a href="#collection" data-filter-link="Kanjeevaram">Kanjeevaram</a>
+        <a href="#collection" data-filter-link="Organza">Organza</a>
+        <a href="#collection" data-filter-link="Bridal">Bridal</a>
+        <a href="#craft">Our Craft</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="search-wrapper" id="search-wrapper">
+          <input type="search" id="header-search" placeholder="Search weaves, colors..." aria-label="Search sarees" />
+          <button class="icon-btn" id="search-toggle-btn" aria-label="Toggle search">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <circle cx="11" cy="11" r="7" />
+              <line x1="21" y1="21" x2="16.65" y2="16.65" />
+            </svg>
+          </button>
+        </div>
+
+        <button class="icon-btn badge-btn" id="wishlist-btn" aria-label="Open wishlist">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+          </svg>
+          <span class="badge" id="wishlist-count">0</span>
+        </button>
+
+        <button class="icon-btn badge-btn" id="cart-btn" aria-label="Open shopping bag">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <path d="M16 10a4 4 0 0 1-8 0" />
+          </svg>
+          <span class="badge" id="cart-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-media">
+        <img src="assets/hero-saree.jpg" alt="Crimson and antique gold Banarasi silk saree draped in warm studio light" />
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="container hero-content">
+        <p class="eyebrow">FESTIVE &amp; HEIRLOOM EDIT · 2026</p>
+        <h1>Woven in Heritage,<br /><em>Draped in Grace</em></h1>
+        <p class="hero-subtitle">
+          Handloom Banarasi katan silks, temple-border Kanjeevarams, and featherlight organzas — curated directly from master weaving clusters across India.
+        </p>
+        <div class="hero-cta-group">
+          <a href="#collection" class="btn btn-primary">Explore Collection</a>
+          <a href="#collection" class="btn btn-outline-light" data-filter-link="Bridal">Shop Bridal Edit</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Strip -->
+    <section class="trust-strip">
+      <div class="container trust-grid">
+        <div class="trust-item">
+          <span class="trust-icon">✦</span>
+          <div>
+            <strong>Silk Mark Certified</strong>
+            <p>100% pure mulberry &amp; tussar yarns</p>
+          </div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon">◈</span>
+          <div>
+            <strong>Direct from Weavers</strong>
+            <p>Varanasi, Kanchipuram &amp; Bhagalpur</p>
+          </div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon">❖</span>
+          <div>
+            <strong>Unstitched Blouse</strong>
+            <p>0.8m matching woven blouse piece included</p>
+          </div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon">↺</span>
+          <div>
+            <strong>7-Day Easy Returns</strong>
+            <p>Insured doorstep pickup &amp; exchange</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Curated Categories -->
+    <section class="section categories-section">
+      <div class="container">
+        <div class="section-header centered">
+          <p class="eyebrow">CURATED BY WEAVE</p>
+          <h2>Explore Signature Looms</h2>
+        </div>
+        <div class="category-cards">
+          <button class="category-card" data-filter-link="Banarasi">
+            <img src="assets/banarasi-indigo.jpg" alt="Banarasi Silk" loading="lazy" />
+            <div class="category-card-overlay">
+              <span>Varanasi</span>
+              <h3>Banarasi Silk</h3>
+            </div>
+          </button>
+          <button class="category-card" data-filter-link="Kanjeevaram">
+            <img src="assets/kanjeevaram-emerald.jpg" alt="Kanjeevaram Silk" loading="lazy" />
+            <div class="category-card-overlay">
+              <span>Tamil Nadu</span>
+              <h3>Kanjeevaram</h3>
+            </div>
+          </button>
+          <button class="category-card" data-filter-link="Organza">
+            <img src="assets/organza-blush.jpg" alt="Floral Organza" loading="lazy" />
+            <div class="category-card-overlay">
+              <span>Contemporary</span>
+              <h3>Hand-Embroidered Organza</h3>
+            </div>
+          </button>
+          <button class="category-card" data-filter-link="Bridal">
+            <img src="assets/bridal-rosegold.jpg" alt="Bridal Tissue Silk" loading="lazy" />
+            <div class="category-card-overlay">
+              <span>Trousseau</span>
+              <h3>Bridal Zari Edit</h3>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Catalog -->
+    <section class="section catalog-section" id="collection">
+      <div class="container">
+        <div class="catalog-header">
+          <div>
+            <p class="eyebrow">THE ATELIER CATALOG</p>
+            <h2>Handwoven Sarees</h2>
+          </div>
+          <div class="catalog-controls">
+            <div class="filter-pills" id="filter-pills" role="tablist" aria-label="Filter sarees by weave">
+              <button class="pill active" data-category="All">All</button>
+              <button class="pill" data-category="Banarasi">Banarasi</button>
+              <button class="pill" data-category="Kanjeevaram">Kanjeevaram</button>
+              <button class="pill" data-category="Organza">Organza</button>
+              <button class="pill" data-category="Tussar & Linen">Tussar &amp; Linen</button>
+              <button class="pill" data-category="Bridal">Bridal</button>
+            </div>
+            <div class="sort-box">
+              <label for="sort-select" class="sr-only">Sort sarees</label>
+              <select id="sort-select">
+                <option value="featured">Sort: Featured</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="rating">Top Rated</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="catalog-meta" id="catalog-meta">
+          <span id="results-count">Showing 8 sarees</span>
+          <button class="text-btn hidden" id="clear-filters-btn">Clear filters</button>
+        </div>
+
+        <div class="product-grid" id="product-grid">
+          <!-- Products rendered dynamically by app.js -->
+        </div>
+
+        <div class="empty-state hidden" id="empty-state">
+          <h3>No sarees match your current selection</h3>
+          <p>Try clearing your search or selecting another weave category.</p>
+          <button class="btn btn-primary" id="empty-reset-btn">View All Sarees</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Craftsmanship Editorial Section -->
+    <section class="section craft-section" id="craft">
+      <div class="container craft-grid">
+        <div class="craft-image">
+          <img src="assets/tussar-terracotta.jpg" alt="Handloom Tussar silk saree with geometric temple border" loading="lazy" />
+        </div>
+        <div class="craft-content">
+          <p class="eyebrow">SLOW FASHION &amp; ARTISANSHIP</p>
+          <h2>Every Thread Carries a Living Tradition</h2>
+          <p>
+            A single heirloom Kanjeevaram or Banarasi kadhua saree takes anywhere from 80 to 180 hours on a traditional pit loom. At Vastra, we partner directly with family-run weaving guilds—ensuring fair wages, zero middlemen, and authentic zari craftsmanship.
+          </p>
+          <div class="craft-stats">
+            <div class="stat">
+              <strong>450+</strong>
+              <span>Master Weaver Families</span>
+            </div>
+            <div class="stat">
+              <strong>120 hrs</strong>
+              <span>Avg. Loom Time per Saree</span>
+            </div>
+            <div class="stat">
+              <strong>100%</strong>
+              <span>Pure Natural Fibres</span>
+            </div>
+          </div>
+          <a href="#collection" class="btn btn-secondary">Discover Handloom Tussar</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Patron Reviews -->
+    <section class="section testimonials-section">
+      <div class="container">
+        <div class="section-header centered">
+          <p class="eyebrow">PATRON NOTES</p>
+          <h2>Loved Across Celebrations</h2>
+        </div>
+        <div class="testimonial-grid">
+          <article class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p>“The emerald Kanjeevaram I ordered for my sister’s wedding had the richest temple zari border. The fall and sheen are unmatched.”</p>
+            <span class="author">— Ananya Deshmukh, Mumbai</span>
+          </article>
+          <article class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p>“Featherlight organza with delicate handwork that stayed crisp all evening. Arrived beautifully wrapped in a breathable muslin bag.”</p>
+            <span class="author">— Meera Krishnan, Bengaluru</span>
+          </article>
+          <article class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p>“Bought the midnight indigo Banarasi for Diwali. Truly heirloom quality and genuine Silk Mark certification inside the box.”</p>
+            <span class="author">— Rituja Kapoor, New Delhi</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter-section">
+      <div class="container newsletter-inner">
+        <div>
+          <p class="eyebrow">THE VASTRA JOURNAL</p>
+          <h2>Receive Early Access to Limited Looms</h2>
+          <p>Small-batch weaves sell out quickly. Join our list for seasonal previews and care guides.</p>
+        </div>
+        <form class="newsletter-form" id="newsletter-form">
+          <input type="email" id="newsletter-email" placeholder="Enter your email address" required />
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <span class="brand-name">VASTRA</span>
+        <p>Preserving India’s handloom heritage through thoughtful curation, ethical weaver partnerships, and timeless silhouettes.</p>
+      </div>
+      <div>
+        <h4>Collections</h4>
+        <ul>
+          <li><a href="#collection" data-filter-link="Banarasi">Banarasi Silk</a></li>
+          <li><a href="#collection" data-filter-link="Kanjeevaram">Kanjeevaram</a></li>
+          <li><a href="#collection" data-filter-link="Organza">Floral Organza</a></li>
+          <li><a href="#collection" data-filter-link="Tussar & Linen">Tussar &amp; Linen</a></li>
+          <li><a href="#collection" data-filter-link="Bridal">Bridal Trousseau</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Atelier Care</h4>
+        <ul>
+          <li><a href="#craft">Silk Care Guide</a></li>
+          <li><a href="#collection">Shipping &amp; Delivery</a></li>
+          <li><a href="#collection">7-Day Returns</a></li>
+          <li><a href="#collection">Silk Mark Authenticity</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Visit Our Studio</h4>
+        <p>14 Kala Ghoda Heritage Lane,<br />Fort, Mumbai 400001</p>
+        <p class="footer-contact">concierge@vastraatelier.in<br />+91 22 4890 3120</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Vastra Handloom Atelier. All rights reserved.</span>
+      <span>Crafted with reverence for Indian looms.</span>
+    </div>
+  </footer>
+
+  <!-- Backdrop Overlay -->
+  <div class="backdrop hidden" id="backdrop"></div>
+
+  <!-- Slide-Over Shopping Bag Drawer -->
+  <aside class="drawer hidden" id="cart-drawer" aria-label="Shopping Bag">
+    <div class="drawer-header">
+      <h3>Your Shopping Bag</h3>
+      <button class="icon-btn" id="close-cart-btn" aria-label="Close shopping bag">✕</button>
+    </div>
+
+    <div class="shipping-progress" id="shipping-progress">
+      <p id="shipping-text">Add ₹4,999 more for complimentary shipping</p>
+      <div class="progress-track">
+        <div class="progress-fill" id="shipping-bar" style="width: 0%"></div>
+      </div>
+    </div>
+
+    <div class="drawer-body" id="cart-items">
+      <!-- Cart items rendered dynamically -->
+    </div>
+
+    <div class="drawer-footer" id="cart-footer">
+      <div class="promo-row">
+        <input type="text" id="promo-input" placeholder="Promo code (try HERITAGE10)" />
+        <button class="btn btn-secondary btn-sm" id="apply-promo-btn">Apply</button>
+      </div>
+      <div class="summary-lines">
+        <div class="summary-line">
+          <span>Subtotal</span>
+          <span id="cart-subtotal">₹0</span>
+        </div>
+        <div class="summary-line hidden" id="discount-line">
+          <span>Promo (HERITAGE10)</span>
+          <span id="cart-discount" class="discount-text">-₹0</span>
+        </div>
+        <div class="summary-line">
+          <span>Shipping</span>
+          <span id="cart-shipping">Calculated at checkout</span>
+        </div>
+        <div class="summary-line total">
+          <span>Estimated Total</span>
+          <span id="cart-total">₹0</span>
+        </div>
+      </div>
+      <button class="btn btn-primary btn-block" id="checkout-btn">Proceed to Checkout</button>
+    </div>
+  </aside>
+
+  <!-- Slide-Over Wishlist Drawer -->
+  <aside class="drawer hidden" id="wishlist-drawer" aria-label="Saved Wishlist">
+    <div class="drawer-header">
+      <h3>Saved Wishlist</h3>
+      <button class="icon-btn" id="close-wishlist-btn" aria-label="Close wishlist">✕</button>
+    </div>
+    <div class="drawer-body" id="wishlist-items">
+      <!-- Wishlist items rendered dynamically -->
+    </div>
+  </aside>
+
+  <!-- Product Quick-View Modal -->
+  <div class="modal hidden" id="product-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <button class="modal-close" id="close-product-modal" aria-label="Close product details">✕</button>
+    <div class="product-modal-grid" id="product-modal-content">
+      <!-- Rendered dynamically -->
+    </div>
+  </div>
+
+  <!-- Checkout Modal -->
+  <div class="modal hidden" id="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkout-title">
+    <button class="modal-close" id="close-checkout-modal" aria-label="Close checkout">✕</button>
+    <div class="checkout-content" id="checkout-content">
+      <div id="checkout-form-view">
+        <p class="eyebrow">SECURE CHECKOUT</p>
+        <h3 id="checkout-title">Complete Your Order</h3>
+        <form id="checkout-form" class="checkout-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="cust-name">Full Name</label>
+              <input type="text" id="cust-name" required placeholder="Priya Sharma" />
+            </div>
+            <div class="form-group">
+              <label for="cust-phone">Phone Number</label>
+              <input type="tel" id="cust-phone" required placeholder="+91 98765 43210" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="cust-email">Email Address</label>
+            <input type="email" id="cust-email" required placeholder="priya@example.com" />
+          </div>
+          <div class="form-group">
+            <label for="cust-address">Delivery Address</label>
+            <input type="text" id="cust-address" required placeholder="Flat 402, Lotus Residency, Bandra West" />
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="cust-city">City</label>
+              <input type="text" id="cust-city" required placeholder="Mumbai" />
+            </div>
+            <div class="form-group">
+              <label for="cust-pin">PIN Code</label>
+              <input type="text" id="cust-pin" required placeholder="400050" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Payment Method</label>
+            <div class="payment-options">
+              <label class="radio-card">
+                <input type="radio" name="payment" value="UPI" checked />
+                <span>UPI / QR</span>
+              </label>
+              <label class="radio-card">
+                <input type="radio" name="payment" value="Card" />
+                <span>Credit / Debit Card</span>
+              </label>
+              <label class="radio-card">
+                <input type="radio" name="payment" value="COD" />
+                <span>Cash on Delivery</span>
+              </label>
+            </div>
+          </div>
+          <div class="checkout-total-bar">
+            <span>Order Total: <strong id="checkout-total-display">₹0</strong></span>
+            <button type="submit" class="btn btn-primary">Place Order</button>
+          </div>
+        </form>
+      </div>
+
+      <div id="checkout-success-view" class="checkout-success hidden">
+        <div class="success-icon">✓</div>
+        <p class="eyebrow">ORDER CONFIRMED</p>
+        <h3>Thank You for Choosing Handloom</h3>
+        <p>Your order <strong id="order-id-display">#VST-2026-1042</strong> has been placed. We’ve sent a confirmation with artisan weave notes to your email.</p>
+        <button class="btn btn-primary" id="continue-shopping-btn">Continue Exploring</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
